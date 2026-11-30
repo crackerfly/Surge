@@ -1,6 +1,18 @@
 # Github Download Microsoft CDN
 DOMAIN-SUFFIX,*.blob.core.windows.net
 
+# Discord
+DOMAIN-SUFFIX,discord.com
+DOMAIN-SUFFIX,discord.gg
+DOMAIN-SUFFIX,discordapp.com
+DOMAIN-SUFFIX,discordapp.net
+DOMAIN-SUFFIX,discord.media
+DOMAIN-SUFFIX,discordsays.com
+DOMAIN-SUFFIX,discord.gift
+DOMAIN-SUFFIX,discord.new
+DOMAIN-SUFFIX,dis.gd
+DOMAIN-SUFFIX,discordstatus.co
+
 # > VPN Domains
 DOMAIN-SUFFIX,moe233.org
 DOMAIN-SUFFIX,qchwnd.moe
