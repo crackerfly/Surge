@@ -1,5 +1,0 @@
-# > Claude 客户端进程与补充域名
-PROCESS-NAME,/Applications/Claude.app/,include-children
-DOMAIN,r.stripe.com
-DOMAIN,fcmtoken.googleapis.com
-IP-CIDR,34.8.0.0/16,no-resolve

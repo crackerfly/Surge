@@ -1,3 +1,0 @@
-# > OpenAI 客户端进程
-PROCESS-NAME,/Applications/ChatGPT.app/,include-children
-PROCESS-NAME,/Applications/Codex.app/,include-children
