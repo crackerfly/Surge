@@ -1,0 +1,136 @@
+# Discord
+DOMAIN-SUFFIX,discordstatus.co
+
+# Bigme
+DOMAIN-SUFFIX,bigme.pro
+DOMAIN-SUFFIX,bigmelook.com
+DOMAIN-SUFFIX,bigme.online
+DOMAIN-SUFFIX,pqjc.site
+
+# Patch
+DOMAIN-SUFFIX,linphone.org
+DOMAIN-SUFFIX,macked.ap
+DOMAIN-SUFFIX,icons8.com
+DOMAIN-SUFFIX,zetatechs.com
+DOMAIN-SUFFIX,gptapi.us
+DOMAIN-SUFFIX,telemetrydeck.com
+DOMAIN-SUFFIX,lemonsqueezy.com
+DOMAIN-SUFFIX,adapty.io
+DOMAIN-SUFFIX,adjust.com
+DOMAIN-SUFFIX,zeabur.app
+DOMAIN-SUFFIX,zeabur.com
+DOMAIN-SUFFIX,freestyle.cc.cd
+DOMAIN-SUFFIX,hshwk.org
+DOMAIN-SUFFIX,rjj.cc
+DOMAIN-SUFFIX,dustinwin.cc.cd
+DOMAIN-SUFFIX,ccwu.cc
+
+# > Hugging Face Platform Infrastructure（Hugging Face 平台基础设施域名）
+DOMAIN-SUFFIX,huggingfaceusercontent.com
+DOMAIN-SUFFIX,endpoints.huggingface.cloud
+
+# > Poe Platform（Quora AI 多模型对话平台）
+DOMAIN-SUFFIX,poeusercontent.com
+
+# > Haruka AI（生成式 AI 对话平台）
+DOMAIN-SUFFIX,haruka.ai
+DOMAIN-SUFFIX,haruka.cloud
+
+# > Voyage AI Platform（Voyage AI Embedding / Rerank 模型服务平台）
+DOMAIN-SUFFIX,voyageai.com
+
+# > AI21 Labs Platform（AI21 Labs 生成式 AI 与语言模型平台）
+DOMAIN-SUFFIX,ai21.com
+
+# > Midjourney Platform（Midjourney 图像生成平台）
+DOMAIN-SUFFIX,midjourney.ghost.io
+
+# > Runway Platform（Runway Gen-2 / Gen-3 视频生成平台）
+DOMAIN-SUFFIX,runwayml.com
+
+# > Stability AI Platform（Stable Diffusion 生成式 AI 平台）
+DOMAIN-SUFFIX,stability.ai
+DOMAIN-SUFFIX,stability.dev
+DOMAIN-SUFFIX,stablediffusionapi.com
+
+# > Pika Platform（Pika AI 视频生成平台）
+DOMAIN-SUFFIX,pika.art
+DOMAIN-SUFFIX,pika-realtime-prod.onrender.com
+
+# > Krea AI Platform（Krea AI 图像 / 视频生成平台）
+DOMAIN-SUFFIX,krea.ai
+
+# > Luma Labs Platform（Luma AI / Dream Machine 平台相关域名）
+DOMAIN-SUFFIX,lumalabs.ai
+
+# > Together AI Platform（Together Computer 开源模型推理 / API 平台）
+DOMAIN-SUFFIX,together.ai
+DOMAIN-SUFFIX,togethercomputer.com
+
+# > Modal Platform（Modal 无服务器 AI 推理与计算平台）
+DOMAIN-SUFFIX,modal.com
+DOMAIN-SUFFIX,modal.run
+
+# > Replicate Platform（Replicate 模型托管与云端推理平台）
+DOMAIN-SUFFIX,replicate.com
+DOMAIN-SUFFIX,replicate.delivery
+
+# > RunPod Platform（RunPod GPU 推理与模型部署平台）
+DOMAIN-SUFFIX,runpod.io
+DOMAIN-SUFFIX,runpod.ai
+DOMAIN-SUFFIX,runpodusercontent.com
+
+# > Suno Platform（Suno AI 音乐生成平台）
+DOMAIN-SUFFIX,content.suno.run
+
+# > HeyGen Platform（HeyGen AI 视频生成平台）
+DOMAIN-SUFFIX,heygen.com
+DOMAIN-SUFFIX,static.heygen.ai
+
+# > PlayHT Platform（PlayHT AI 语音生成平台）
+DOMAIN-SUFFIX,play.ht
+DOMAIN-SUFFIX,play.ai
+
+# > LOVO AI Platform（LOVO AI 语音生成平台）
+DOMAIN-SUFFIX,lovo.ai
+
+# > Revoice Platform（Revoice AI 语音克隆平台）
+DOMAIN-SUFFIX,revoice.ai
+
+# > Synthesia Platform（Synthesia AI 数字人视频生成平台）
+DOMAIN-SUFFIX,synthesia.io
+
+# > Fable Studio / Showrunner Platform（Fable AI 剧集生成平台）
+DOMAIN-SUFFIX,fable-studio.com
+DOMAIN-SUFFIX,fable.app
+DOMAIN-SUFFIX,showrunner.ai
+
+# > AI Business（AI 行业资讯与研究媒体）
+DOMAIN-SUFFIX,aibusiness.com
+
+# > Fireworks AI Platform（Fireworks 推理加速与模型托管平台）
+DOMAIN-SUFFIX,fireworks.ai
+
+# > Tia AI Platform（Tia 生成式 AI 服务平台）
+DOMAIN-SUFFIX,tia-ai.com
+
+# > Speechify Platform（AI 语音朗读与文本转语音服务）
+DOMAIN-SUFFIX,speechify.com
+
+# > Palantir Platform（企业数据分析与 AIP 人工智能平台）
+DOMAIN-SUFFIX,palantir.com
+
+# > Nrich.ai Platform（AI 推荐与生成式服务平台）
+DOMAIN-SUFFIX,nrich.ai
+
+# > Flowise Platform（AI Agent 与 LLM 工作流开发平台）
+DOMAIN-SUFFIX,flowiseai.com
+
+# > Langflow Platform（AI Agent 与 LLM 工作流开发平台）
+DOMAIN-SUFFIX,langflow.org
+
+# Monica
+DOMAIN-SUFFIX,monica-cdn.im
+
+# Manus
+DOMAIN-KEYWORD,manus
