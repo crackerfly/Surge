@@ -1,4 +1,0 @@
-# > 国内应用进程直连
-PROCESS-NAME,/Applications/TencentMeeting.app/,include-children
-PROCESS-NAME,/Applications/oss-browser2.app/,include-children
-PROCESS-NAME,/Applications/WeChat.app/,include-children

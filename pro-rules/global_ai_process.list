@@ -1,4 +1,0 @@
-# > Google 系与通用 AI 客户端进程
-PROCESS-NAME,/Applications/Antigravity.app/,include-children
-PROCESS-NAME,/Applications/Gemini.app/,include-children
-PROCESS-NAME,/Applications/Cindy.app/,include-children
