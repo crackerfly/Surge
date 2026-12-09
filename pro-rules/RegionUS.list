@@ -1,8 +1,6 @@
 # > 美国国别、政府军方高校及代表性城市顶级域
 DOMAIN-SUFFIX,us
-DOMAIN-SUFFIX,gov
 DOMAIN-SUFFIX,mil
-DOMAIN-SUFFIX,edu
 DOMAIN-SUFFIX,nyc
 DOMAIN-SUFFIX,boston
 DOMAIN-SUFFIX,miami
