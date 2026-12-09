@@ -1,0 +1,19 @@
+#!MANAGED-CONFIG https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/include-external/URLRewrite.dconf interval=21600 strict=false
+
+[URL Rewrite]
+# > Google 搜索 .cn 跳转至 .com
+^https?://(.*?\.)?(?:g|google)\.cn https://$1google.com 302
+
+# > Google 地图 .cn 跳转至 .com
+^https?://(?:ditu|maps)\.google\.cn https://maps.google.com 302
+
+# > 微博短链跳转
+^http://t\.cn http://sinaurl.cn 302
+
+# > NGA 论坛旧域名跳转至 ngabbs.com
+^https?://nga\.178\.com https://ngabbs.com 302
+^https?://bbs\.nga\.cn https://ngabbs.com 302
+
+# > 维基百科跳转至 Wikiwand
+"^https://zh\.(m\.)?wikipedia\.org/zh(-\w*)?(?=/)" https://www.wikiwand.com/zh$2 302
+^https://(\w+)\.(m\.)?wikipedia\.org/wiki https://www.wikiwand.com/$1 302
