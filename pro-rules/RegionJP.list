@@ -7,3 +7,7 @@ DOMAIN-SUFFIX,nagoya
 DOMAIN-SUFFIX,yokohama
 DOMAIN-SUFFIX,okinawa
 DOMAIN-SUFFIX,ryukyu
+
+# > 韩国国别及韩文国际化后缀（.한국）
+DOMAIN-SUFFIX,kr
+DOMAIN-SUFFIX,xn--3e0b707e

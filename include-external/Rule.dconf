@@ -107,4 +107,3 @@ RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerf
 RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/RegionTW.list,TW,update-interval=21600
 RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/RegionHK.list,HK,update-interval=21600
 RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/RegionSG.list,SG,update-interval=21600
-RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/RegionKR.list,KR,update-interval=21600
