@@ -82,12 +82,16 @@ RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/ACL4SSR/
 RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/surge/paypal.list,Manual,update-interval=21600
 # > 自定义代理补充
 RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/CustomFixProxy.list,Proxies,update-interval=21600
-# > 备用：小米规则集直连
-# RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/xiaomi.list,DIRECT,update-interval=21600
-# > 国际流媒体域名
-RULE-SET,https://ruleset.skk.moe/List/non_ip/stream.conf,GlobalMedia,update-interval=21600
 # > 广告拦截（217heidai 国内精简合并库，置于直连大包前防漏拦）
 DOMAIN-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblocksurgelite.list,AdGuard,extended-matching,update-interval=21600
+# > 国际流媒体域名
+RULE-SET,https://ruleset.skk.moe/List/non_ip/stream.conf,GlobalMedia,update-interval=21600
+# > 国家与地区顶级域名后缀分流（无对应地区可用节点时自动回退 Smatic）
+RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/RegionUS.list,US,update-interval=21600
+RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/RegionJP.list,JP,update-interval=21600
+RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/RegionTW.list,TW,update-interval=21600
+RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/RegionHK.list,HK,update-interval=21600
+RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/RegionSG.list,SG,update-interval=21600
 # > 通用代理域名大包
 DOMAIN-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/proxy.txt,Proxies,update-interval=21600
 # > 国内游戏下载与直连域名大包
@@ -101,9 +105,3 @@ RULE-SET,https://ruleset.skk.moe/List/ip/stream.conf,GlobalMedia,no-resolve,upda
 # > 中国大陆 ASN 与 GeoIP 直连
 RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/missuo/ASN-China/main/ASN.China.list,DIRECT,update-interval=21600
 GEOIP,CN,DIRECT
-# > 国家与地区顶级域名后缀分流（无对应地区可用节点时自动回退 Smatic）
-RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/RegionUS.list,US,update-interval=21600
-RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/RegionJP.list,JP,update-interval=21600
-RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/RegionTW.list,TW,update-interval=21600
-RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/RegionHK.list,HK,update-interval=21600
-RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/RegionSG.list,SG,update-interval=21600
