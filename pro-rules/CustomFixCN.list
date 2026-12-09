@@ -1,0 +1,41 @@
+# > Adobe、驱动更新与直连白名单覆盖
+DOMAIN,cn.download.nvidia.com
+DOMAIN,doh.dns.apple.com
+DOMAIN-SUFFIX,adobe.io
+DOMAIN-SUFFIX,adobe.com
+DOMAIN-SUFFIX,adobestats.io
+DOMAIN-SUFFIX,hstatic.io
+DOMAIN-SUFFIX,adobegenuine.com
+DOMAIN-SUFFIX,adnxs.com
+DOMAIN-SUFFIX,googletraveladservices-cn.com
+
+# > 公益站
+DOMAIN-SUFFIX,x666.me
+DOMAIN-SUFFIX,hotaruapi.com
+DOMAIN-SUFFIX,215.im
+DOMAIN-SUFFIX,h-e.top
+DOMAIN-SUFFIX,qaq.al
+DOMAIN-SUFFIX,hybgzs.com
+DOMAIN-SUFFIX,198836.xyz
+
+# > 机场节点域名直连
+DOMAIN-SUFFIX,qchwnd.moe
+DOMAIN-SUFFIX,aikunapp.com
+DOMAIN-SUFFIX,t4kz6py9.top
+DOMAIN-SUFFIX,ccddn4.icu
+DOMAIN-SUFFIX,ccdnadns.cc
+DOMAIN-SUFFIX,chylink.xyz
+
+# > OA
+DOMAIN-SUFFIX,sectrend.net
+
+# > 京东海外及补充域名
+DOMAIN-SUFFIX,goselling.com
+DOMAIN-SUFFIX,jd.co.th
+DOMAIN-SUFFIX,jd.id
+DOMAIN-SUFFIX,jd.ru
+DOMAIN-SUFFIX,joybuy.com
+DOMAIN-SUFFIX,joybuy.es
+DOMAIN-SUFFIX,toplife.com
+DOMAIN-SUFFIX,wdfok.com
+DOMAIN-SUFFIX,yihaomall.com
