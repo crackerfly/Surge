@@ -84,6 +84,8 @@ RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/Quixotic
 RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/CustomFixProxy.list,Proxies,update-interval=21600
 # > 广告拦截（217heidai 国内精简合并库，置于直连大包前防漏拦）
 DOMAIN-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblocksurgelite.list,AdGuard,extended-matching,update-interval=21600
+# > Netflix
+RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/Repcz/Tool/X/Surge/Rules/Netflix.list,Netflix,update-interval=21600
 # > 国际流媒体域名
 RULE-SET,https://ruleset.skk.moe/List/non_ip/stream.conf,GlobalMedia,update-interval=21600
 # > 国家与地区顶级域名后缀分流（无对应地区可用节点时自动回退 Smatic）
