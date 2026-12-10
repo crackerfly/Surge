@@ -60,7 +60,7 @@ hotspot.cslwifi.com = server:system
 
 # > Apple 网络认证检测与 Siri（强制系统原生解析库）
 captive.apple.com = server:force-syslib
-guzzoni.apple.com = server:force-syslib
+guzzoni.apple.com = server:system
 
 # > Firebase 消息推送静态 IP
 mtalk.google.com = 108.177.125.188
