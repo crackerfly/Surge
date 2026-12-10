@@ -92,11 +92,14 @@ RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerf
 RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/RegionTW.list,TW,update-interval=21600
 RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/RegionHK.list,HK,update-interval=21600
 RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/RegionSG.list,SG,update-interval=21600
-# > 通用代理域名大包
-DOMAIN-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/proxy.txt,Proxies,update-interval=21600
 # > 国内游戏下载与直连域名大包
 RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/surge/games-cn.list,DIRECT,update-interval=21600
 DOMAIN-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/direct.txt,DIRECT,update-interval=21600
+# > 微软下载 CDN 与国内游戏下载直连（必须在通用代理大包之前）
+RULE-SET,https://ruleset.skk.moe/List/non_ip/microsoft_cdn.conf,DIRECT,update-interval=21600
+RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/surge/games-cn.list,DIRECT,update-interval=21600
+# > 通用代理域名大包
+DOMAIN-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/proxy.txt,Proxies,update-interval=21600
 # > Cloudflare、Telegram 与流媒体 IP / ASN 段（全部 no-resolve 避免提前触发本地 DNS）
 RULE-SET,https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/classical/cloudflare.list,Agentic,no-resolve,update-interval=21600
 RULE-SET,https://ruleset.skk.moe/List/ip/telegram.conf,Proxies,no-resolve,update-interval=21600
