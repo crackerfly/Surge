@@ -1,3 +1,4 @@
 # > OpenAI 客户端进程
-PROCESS-NAME,/Applications/ChatGPT.app/,include-children
+# ChatGPT：整体劫持，但排除内置浏览器（Frameworks 下的 Chromium 进程、被拉起的 Chrome、WebKit），这些改按域名规则分流
+AND,((PROCESS-NAME,/Applications/ChatGPT.app/,include-children),(NOT,((OR,((PROCESS-NAME,/Applications/ChatGPT.app/Contents/Frameworks/),(PROCESS-NAME,/Applications/Google Chrome.app/),(PROCESS-NAME,com.apple.WebKit.Networking))))))
 PROCESS-NAME,/Applications/Codex.app/,include-children
