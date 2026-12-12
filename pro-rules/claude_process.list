@@ -1,5 +1,6 @@
 # > Claude 客户端进程与补充域名
-PROCESS-NAME,/Applications/Claude.app/,include-children
+# Claude：整体劫持，但排除内置浏览器（Frameworks 下的 Chromium 进程、被拉起的 Chrome、WebKit），这些改按域名规则分流
+AND,((PROCESS-NAME,/Applications/Claude.app/,include-children),(NOT,((OR,((PROCESS-NAME,/Applications/Claude.app/Contents/Frameworks/),(PROCESS-NAME,/Applications/Google Chrome.app/),(PROCESS-NAME,com.apple.WebKit.Networking))))))
 DOMAIN,r.stripe.com
 DOMAIN,fcmtoken.googleapis.com
 IP-CIDR,34.8.0.0/16,no-resolve
