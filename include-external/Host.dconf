@@ -1,4 +1,4 @@
-#!MANAGED-CONFIG https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/include-external/Host.dconf interval=21600 strict=false
+#!MANAGED-CONFIG https://gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/include-external/Host.dconf interval=21600 strict=false
 
 [Host]
 # > 加密 DNS 域名静态引导 IP
@@ -74,60 +74,60 @@ www.cloudflare.com = server:8.8.4.4,149.112.112.10
 api.meta.ai = server:8.8.4.4,149.112.112.10
 
 # > AI 服务规则集指定 DNS
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/anthropic.list = server:8.8.4.4,149.112.112.10
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/openai.list = server:8.8.4.4,149.112.112.10
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/google-ai.list = server:8.8.4.4,149.112.112.10
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/cloudflare-ai.list = server:8.8.4.4,149.112.112.10
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/meta-ai.list = server:8.8.4.4,149.112.112.10
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/x-ai.list = server:8.8.4.4,149.112.112.10
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/perplexity.list = server:168.126.63.2,149.112.112.10
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/lovart.list = server:168.126.63.2,149.112.112.10
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/copilot.list = server:168.126.63.2,149.112.112.10
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/cursor.list = server:168.126.63.2,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/anthropic.list = server:8.8.4.4,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/openai.list = server:8.8.4.4,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/google-ai.list = server:8.8.4.4,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/cloudflare-ai.list = server:8.8.4.4,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/meta-ai.list = server:8.8.4.4,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/x-ai.list = server:8.8.4.4,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/perplexity.list = server:168.126.63.2,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/lovart.list = server:168.126.63.2,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/copilot.list = server:168.126.63.2,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/cursor.list = server:168.126.63.2,149.112.112.10
 
 # > Cloudflare 国际与国内站点分流 DNS
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/cloudflare.list = server:8.8.4.4,149.112.112.10
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/cloudflare-cn.list = server:https://doh.pub/dns-query,h3://10000.alidns.com/dns-query
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/cloudflare.list = server:8.8.4.4,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/cloudflare-cn.list = server:https://doh.pub/dns-query,h3://10000.alidns.com/dns-query
 
 # > Adobe Firefly 指定 DNS
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/adobe-firefly.list = server:168.126.63.2,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/adobe-firefly.list = server:168.126.63.2,149.112.112.10
 
 # > Apple 国内与全球服务指定 DNS
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/HostAppleChinaDNS.list = server:223.5.5.5,119.29.29.29
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/surge/apple.list = server:https://doh.dns.apple.com/dns-query,h3://dns.alidns.com/dns-query
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/HostAppleChinaDNS.list = server:223.5.5.5,119.29.29.29
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/surge/apple.list = server:https://doh.dns.apple.com/dns-query,h3://dns.alidns.com/dns-query
 
 # > 阿里系域名指定 DNS
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/alibaba.list = server:h3://dns.alidns.com/dns-query,h3://10000.alidns.com/dns-query
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/alibaba.list = server:h3://dns.alidns.com/dns-query,h3://10000.alidns.com/dns-query
 
 # > 腾讯系域名指定 DNS
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/tencent.list = server:https://doh.pub/dns-query,h3://10000.alidns.com/dns-query
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/tencent.list = server:https://doh.pub/dns-query,h3://10000.alidns.com/dns-query
 
 # > 百度系域名指定 DNS
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/baidu.list = server:180.76.76.76,tcp://114.114.114.114
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/baidu.list = server:180.76.76.76,tcp://114.114.114.114
 
 # > 字节系域名指定 DNS
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/bytedance.list = server:tcp://180.184.2.2,tcp://114.114.114.114
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/bytedance.list = server:tcp://180.184.2.2,tcp://114.114.114.114
 
 # > GitHub 指定 DNS
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/github.list = server:8.8.4.4,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/github.list = server:8.8.4.4,149.112.112.10
 
 # > Google、YouTube 与国际流媒体指定 DNS
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/surge/youtube.list = server:8.8.4.4,149.112.112.10
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/surge/google.list = server:8.8.4.4,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/surge/youtube.list = server:8.8.4.4,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/surge/google.list = server:8.8.4.4,149.112.112.10
 RULE-SET:https://ruleset.skk.moe/List/non_ip/stream.conf = server:8.8.4.4,149.112.112.10
 
 # > 开发设计工具、PayPal 及自定义代理集指定 DNS
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/CustomFixProxy.list = server:8.8.4.4,149.112.112.10
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/figma.list = server:8.8.4.4,149.112.112.10
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/pinterest.list = server:8.8.4.4,149.112.112.10
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/coding.list = server:8.8.4.4,149.112.112.10
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/CustomFixUS.list = server:8.8.4.4,149.112.112.10
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Docker.list = server:8.8.4.4,149.112.112.10
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/surge/paypal.list = server:8.8.4.4,149.112.112.10
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Developer.list = server:8.8.4.4,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/CustomFixProxy.list = server:8.8.4.4,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/figma.list = server:8.8.4.4,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/pinterest.list = server:8.8.4.4,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/coding.list = server:8.8.4.4,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/CustomFixUS.list = server:8.8.4.4,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Docker.list = server:8.8.4.4,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/surge/paypal.list = server:8.8.4.4,149.112.112.10
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Developer.list = server:8.8.4.4,149.112.112.10
 
 # > 小米系域名指定 DNS
-RULE-SET:https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/xiaomi.list = server:223.6.6.6,tcp://114.114.114.114
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/xiaomi.list = server:223.6.6.6,tcp://114.114.114.114
 
 # > 中国政府网域名指定 DNS
 *.gov.cn = server:119.29.29.29,tcp://114.114.114.114
