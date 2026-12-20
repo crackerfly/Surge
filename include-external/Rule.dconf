@@ -1,4 +1,4 @@
-#!MANAGED-CONFIG https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/include-external/Rule.dconf interval=21600 strict=false
+#!MANAGED-CONFIG https://gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/include-external/Rule.dconf interval=21600 strict=false
 
 [Rule]
 # > 局域网与保留地址
