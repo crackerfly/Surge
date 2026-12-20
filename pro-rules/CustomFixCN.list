@@ -1,6 +1,5 @@
 # > Adobe、驱动更新与直连白名单覆盖
 DOMAIN,cn.download.nvidia.com
-DOMAIN,doh.dns.apple.com
 DOMAIN-SUFFIX,adobe.io
 DOMAIN-SUFFIX,adobe.com
 DOMAIN-SUFFIX,adobestats.io
@@ -8,6 +7,43 @@ DOMAIN-SUFFIX,hstatic.io
 DOMAIN-SUFFIX,adobegenuine.com
 DOMAIN-SUFFIX,adnxs.com
 DOMAIN-SUFFIX,googletraveladservices-cn.com
+
+# iCloud 云盘与 CloudKit
+DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,icloud.com.cn
+DOMAIN-SUFFIX,icloud-content.com
+DOMAIN-SUFFIX,icloud-content.com.cn
+DOMAIN-SUFFIX,apple-cloudkit.com
+DOMAIN-SUFFIX,icloud.apple.com
+
+# App Store 页面、商店配置、内容与下载
+DOMAIN-SUFFIX,apps.apple.com
+DOMAIN-SUFFIX,itunes.apple.com
+DOMAIN-SUFFIX,mzstatic.com
+
+# Apple 中国区服务与定位
+DOMAIN-SUFFIX,apple.com.cn
+DOMAIN-SUFFIX,cn.apple.com
+DOMAIN-SUFFIX,cn.ls.apple.com
+DOMAIN,api.smoot.apple.cn
+DOMAIN-SUFFIX,cn-ssl.ls.apple.com
+DOMAIN,gs-loc-cn.apple.com
+DOMAIN-SUFFIX,gspe19-cn-ssl.ls.apple.com
+DOMAIN,appleintelligencefeedback.care.apple.com
+
+# Apple 中国区其他域名
+DOMAIN-SUFFIX,applestore.com.cn
+DOMAIN-SUFFIX,applecomputer.com.cn
+DOMAIN-SUFFIX,applecenter.com.cn
+DOMAIN-SUFFIX,appledns.com.cn
+DOMAIN-SUFFIX,apple-dns.com.cn
+DOMAIN-SUFFIX,applepaycash.com.cn
+DOMAIN-SUFFIX,applepaysupplies.com.cn
+DOMAIN-SUFFIX,appletv4.com.cn
+DOMAIN-SUFFIX,ipod.com.cn
+DOMAIN-SUFFIX,macbookair.com.cn
+DOMAIN-SUFFIX,livephotos.com.cn
+DOMAIN-SUFFIX,ecgapp.com.cn
 
 # > 公益站
 DOMAIN-SUFFIX,x666.me
