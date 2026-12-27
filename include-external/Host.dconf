@@ -126,6 +126,9 @@ RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/
 RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/surge/paypal.list = server:8.8.4.4,149.112.112.10
 RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Developer.list = server:8.8.4.4,149.112.112.10
 
+# > 其他顶级域名集指定 DNS
+RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/crackerfly/Surge/refs/heads/main/pro-rules/HosTLD.list = server:8.8.4.4,9.9.9.9
+
 # > 小米系域名指定 DNS
 RULE-SET:https://gh-proxy.org/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/xiaomi.list = server:223.6.6.6,tcp://114.114.114.114
 
